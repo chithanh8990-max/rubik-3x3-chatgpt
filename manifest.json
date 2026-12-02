@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Rubik 3×3 — Từ cơ bản đến nâng cao",
+  "short_name": "Rubik 3×3",
+  "description": "Ứng dụng chơi và học giải Rubik 3×3 bằng tiếng Việt, lưu dữ liệu trên thiết bị và hỗ trợ offline.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F0F23",
+  "theme_color": "#0F0F23",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
